@@ -23,7 +23,7 @@ export default function Page() {
       <div className="flex flex-col gap-y-3 mb-12">
         <div className="flex flex-row justify-between">
           <p className="font-normal">
-            <Link className="font-medium underline underline-offset-2 transition-colors decoration-[#505050] hover:decoration-foreground" href="https://www.belorusneft.by/">Altoros</Link>
+            <Link className="font-medium underline underline-offset-2 transition-colors decoration-[#505050] hover:decoration-foreground" href="https://ventionteams.com/">Vention</Link>
             , Middle Front-end developer
           </p>
           <p className="opacity-50 text-sm font-light">august 2024 - now</p>
@@ -40,7 +40,7 @@ export default function Page() {
         <hr />
         <div className="flex flex-row justify-between">
           <p className="font-normal">
-            <Link className="font-medium underline underline-offset-2 transition-colors decoration-[#505050] hover:decoration-foreground" href="https://itechart.com">Vention</Link>
+            <Link className="font-medium underline underline-offset-2 transition-colors decoration-[#505050] hover:decoration-foreground" href="https://ventionteams.com/">Vention</Link>
             , Front-end developer
           </p>
           <p className="opacity-50  text-sm font-light">september 2020 - april 2023</p>
